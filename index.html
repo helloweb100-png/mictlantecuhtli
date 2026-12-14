@@ -57,6 +57,12 @@
 </head>
 <body>
 
+<!-- Íconos de redes (se reutilizan con <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.2v5.6l4.9-2.8z" fill="currentColor"/></symbol>
+</svg>
+
 <!-- Filtro SVG de grietas para el wordmark -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="cracks" x="-5%" y="-10%" width="110%" height="120%">
@@ -105,6 +111,10 @@
     <a href="#tienda">Tienda</a>
     <a href="#contacto">Contacto</a>
   </nav>
+  <div class="hdr-soc">
+    <a href="https://www.instagram.com/baconstudiosmexico/" target="_blank" rel="noopener" aria-label="Instagram de ELBACON studio mx"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg></a>
+    <a href="https://www.youtube.com/@ELBACONstudiomx" target="_blank" rel="noopener" aria-label="YouTube de ELBACON studio mx"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg></a>
+  </div>
   <a class="btn btn-sm btn-primary hdr-cta" href="#tienda">Quiero mi merch</a>
   <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
 </header>
@@ -165,6 +175,10 @@
       <a class="btn btn-primary btn-lg" href="#descenso">Quiero bajar al Mictlán</a>
       <a class="btn btn-ghost btn-lg" href="#tienda">Ver la mercancía</a>
     </div>
+    <p class="soc-row hi" style="--d:1.25s"><span>Síguenos</span>
+      <a href="https://www.instagram.com/baconstudiosmexico/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-ig"/></svg>Instagram</a>
+      <a href="https://www.youtube.com/@ELBACONstudiomx" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><use href="#i-yt"/></svg>YouTube</a>
+    </p>
   </div>
 
   <div class="hero-foot hi" style="--d:1.4s">
@@ -217,15 +231,15 @@
 <section id="descenso" class="descenso dark" data-scrub aria-labelledby="desc-t">
   <div class="d-sticky">
     <div class="d-stage" aria-hidden="true">
-      <img class="d-bg" src="assets/img/027-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720">
-      <img class="d-bg" src="assets/img/021-whatsapp-image-20261211-181645.jpg" alt="" width="1282" height="720" loading="lazy">
+      <img class="d-bg" src="assets/img/021-whatsapp-image-20261211-181645.jpg" alt="" width="1282" height="720">
       <img class="d-bg" src="assets/img/022-whatsapp-image-20261211-181645.jpg" alt="" width="1282" height="720" loading="lazy">
       <img class="d-bg" src="assets/img/023-whatsapp-image-20261211-181645.jpg" alt="" width="1282" height="720" loading="lazy">
       <img class="d-bg" src="assets/img/024-whatsapp-image-20261211-181645.jpg" alt="" width="1282" height="720" loading="lazy">
       <img class="d-bg" src="assets/img/025-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720" loading="lazy">
       <img class="d-bg" src="assets/img/026-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720" loading="lazy">
       <img class="d-bg" src="assets/img/028-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720" loading="lazy">
-      <img class="d-bg" src="assets/img/031-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720" loading="lazy">
+      <img class="d-bg" src="assets/img/027-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720" loading="lazy">
+      <img class="d-bg" src="assets/img/029-whatsapp-image-20261211-181646.jpg" alt="" width="1282" height="720" loading="lazy">
       <div class="d-tint"></div>
       <canvas id="d-embers" class="embers"></canvas>
       <div class="d-vig"></div>
@@ -257,15 +271,15 @@
     </div>
 
     <ol class="d-list">
-      <li class="lvl" style="--bg:url('assets/img/027-whatsapp-image-20261211-181646.jpg')" data-tint="#6E7FA8" data-n="I"><span class="lvl-n">I</span><h3>Apanohuaya</h3><p class="d-mean">«el paso del agua»</p><p class="d-line">Un río que se cruza con ayuda de un perro fiel.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/021-whatsapp-image-20261211-181645.jpg')" data-tint="#2FD4B8" data-n="II"><span class="lvl-n">II</span><h3>Tepetl Monamictlan</h3><p class="d-mean">«donde los cerros se juntan»</p><p class="d-line">Montañas que se cierran sobre quien pasa.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/022-whatsapp-image-20261211-181645.jpg')" data-tint="#7C6BD6" data-n="III"><span class="lvl-n">III</span><h3>Itztepetl</h3><p class="d-mean">«cerro de obsidiana»</p><p class="d-line">Filos de piedra negra que cortan el camino.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/023-whatsapp-image-20261211-181645.jpg')" data-tint="#8FD3FF" data-n="IV"><span class="lvl-n">IV</span><h3>Cehuelóyan</h3><p class="d-mean">«lugar del frío»</p><p class="d-line">Un viento helado como el filo de la obsidiana.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/024-whatsapp-image-20261211-181645.jpg')" data-tint="#FF9A1F" data-n="V"><span class="lvl-n">V</span><h3>Pancuetlacaloyan</h3><p class="d-mean">«donde ondean las banderas»</p><p class="d-line">Estandartes sobre las almas que pasan.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/025-whatsapp-image-20261211-181646.jpg')" data-tint="#E8E2C8" data-n="VI"><span class="lvl-n">VI</span><h3>Temiminalóyan</h3><p class="d-mean">«donde las flechas atraviesan»</p><p class="d-line">Una lluvia de saetas sin arquero visible.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/026-whatsapp-image-20261211-181646.jpg')" data-tint="#C8301E" data-n="VII"><span class="lvl-n">VII</span><h3>Teocoyocualloyan</h3><p class="d-mean">«donde las fieras devoran corazones»</p><p class="d-line">Bestias que reclaman lo que late.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/028-whatsapp-image-20261211-181646.jpg')" data-tint="#4A5D6B" data-n="VIII"><span class="lvl-n">VIII</span><h3>Izmictlan Apochcalolca</h3><p class="d-mean">«la niebla de obsidiana»</p><p class="d-line">Oscuridad espesa donde el rumbo se pierde.</p></li>
-      <li class="lvl" style="--bg:url('assets/img/031-whatsapp-image-20261211-181646.jpg')" data-tint="#FFD25A" data-n="IX"><span class="lvl-n">IX</span><h3>Chicunamictlan</h3><p class="d-mean">«el último reposo»</p><p class="d-line">Aquí termina el viaje… y empieza el encuentro con Mictlantecuhtli.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/021-whatsapp-image-20261211-181645.jpg')" data-tint="#6E7FA8" data-n="I"><span class="lvl-n">I</span><h3>Apanohuaya</h3><p class="d-mean">«el paso del agua»</p><p class="d-line">Un río que se cruza con ayuda de un perro fiel.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/022-whatsapp-image-20261211-181645.jpg')" data-tint="#2FD4B8" data-n="II"><span class="lvl-n">II</span><h3>Tepetl Monamictlan</h3><p class="d-mean">«donde los cerros se juntan»</p><p class="d-line">Montañas que se cierran sobre quien pasa.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/023-whatsapp-image-20261211-181645.jpg')" data-tint="#7C6BD6" data-n="III"><span class="lvl-n">III</span><h3>Itztepetl</h3><p class="d-mean">«cerro de obsidiana»</p><p class="d-line">Filos de piedra negra que cortan el camino.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/024-whatsapp-image-20261211-181645.jpg')" data-tint="#8FD3FF" data-n="IV"><span class="lvl-n">IV</span><h3>Cehuelóyan</h3><p class="d-mean">«lugar del frío»</p><p class="d-line">Un viento helado como el filo de la obsidiana.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/025-whatsapp-image-20261211-181646.jpg')" data-tint="#FF9A1F" data-n="V"><span class="lvl-n">V</span><h3>Pancuetlacaloyan</h3><p class="d-mean">«donde ondean las banderas»</p><p class="d-line">Estandartes sobre las almas que pasan.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/026-whatsapp-image-20261211-181646.jpg')" data-tint="#E8E2C8" data-n="VI"><span class="lvl-n">VI</span><h3>Temiminalóyan</h3><p class="d-mean">«donde las flechas atraviesan»</p><p class="d-line">Una lluvia de saetas sin arquero visible.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/028-whatsapp-image-20261211-181646.jpg')" data-tint="#C8301E" data-n="VII"><span class="lvl-n">VII</span><h3>Teocoyocualloyan</h3><p class="d-mean">«donde las fieras devoran corazones»</p><p class="d-line">Bestias que reclaman lo que late.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/027-whatsapp-image-20261211-181646.jpg')" data-tint="#4A5D6B" data-n="VIII"><span class="lvl-n">VIII</span><h3>Izmictlan Apochcalolca</h3><p class="d-mean">«la niebla de obsidiana»</p><p class="d-line">Oscuridad espesa donde el rumbo se pierde.</p></li>
+      <li class="lvl" style="--bg:url('assets/img/029-whatsapp-image-20261211-181646.jpg')" data-tint="#FFD25A" data-n="IX"><span class="lvl-n">IX</span><h3>Chicunamictlan</h3><p class="d-mean">«el último reposo»</p><p class="d-line">Aquí termina el viaje… y empieza el encuentro con Mictlantecuhtli.</p></li>
     </ol>
 
     <p class="d-note">Nombres tomados de la tradición náhuatl; las fuentes varían.</p>
@@ -360,9 +374,7 @@
           <h3>Cempasúchil</h3><p>La flor cuyo color y aroma guían el regreso de las almas.</p>
         </article>
         <article class="c-card rv rv-tilt" style="--d:.4s">
-          <div class="c-art">
-            <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><g fill="none" stroke="#2FD4B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M18 78l8-26 14-8 12 4 18-14 10 8-6 14 14 4 10 20-12 4-8-10H50l-6 14H30l2-14z"/><path d="M82 38l8-12 6 10M30 52l-8-6"/><circle cx="38" cy="54" r="1.8" fill="#2FD4B8"/></g></svg>
-          </div>
+          <div class="c-art"><img src="assets/img/sprite-xolo.png" alt="Xoloitzcuintle en pixel art, el perro guía de las almas" width="360" height="340" loading="lazy"></div>
           <h3>El perro guía</h3><p>Acompaña a las almas en el cruce del río.</p>
         </article>
       </div>
@@ -414,17 +426,17 @@
       <button class="gal-i" data-lb="assets/img/037-whatsapp-image-20261211-182952.jpg" data-cap="Guerreros ante la pirámide"><img src="assets/img/037-whatsapp-image-20261211-182952.jpg" alt="Escena de guerreros ante una pirámide" width="640" height="360" loading="lazy"></button>
     </div></div></div>
     <div class="gal-row g-b"><div class="gal-track"><div class="gal-group">
-      <button class="gal-i" data-lb="assets/img/021-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel II"><img src="assets/img/021-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art de montañas" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/022-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel III"><img src="assets/img/022-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art de roca negra" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/023-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel IV"><img src="assets/img/023-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art de un paisaje helado" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/024-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel V"><img src="assets/img/024-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art con estandartes" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/025-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel VI"><img src="assets/img/025-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art de un campo de flechas" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/026-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel VII"><img src="assets/img/026-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art rojizo de fieras" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/027-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel I"><img src="assets/img/027-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art de un río" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/028-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel VIII"><img src="assets/img/028-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art con niebla oscura" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/029-whatsapp-image-20261211-181646.jpg" data-cap="Atmósfera del Mictlán"><img src="assets/img/029-whatsapp-image-20261211-181646.jpg" alt="Atmósfera pixel art del Mictlán" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/021-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel I"><img src="assets/img/021-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art de montañas" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/022-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel II"><img src="assets/img/022-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art de roca negra" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/023-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel III"><img src="assets/img/023-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art de un paisaje helado" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/024-whatsapp-image-20261211-181645.jpg" data-cap="Fondo del nivel IV"><img src="assets/img/024-whatsapp-image-20261211-181645.jpg" alt="Fondo pixel art con estandartes" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/025-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel V"><img src="assets/img/025-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art de un campo de flechas" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/026-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel VI"><img src="assets/img/026-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art rojizo de fieras" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/028-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel VII"><img src="assets/img/028-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art con niebla oscura" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/027-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel VIII"><img src="assets/img/027-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art de un río" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/029-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel IX"><img src="assets/img/029-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art del último nivel" width="640" height="360" loading="lazy"></button>
       <button class="gal-i" data-lb="assets/img/030-whatsapp-image-20261211-181646.jpg" data-cap="Atmósfera del Mictlán"><img src="assets/img/030-whatsapp-image-20261211-181646.jpg" alt="Atmósfera pixel art con luz de antorchas" width="640" height="360" loading="lazy"></button>
-      <button class="gal-i" data-lb="assets/img/031-whatsapp-image-20261211-181646.jpg" data-cap="Fondo del nivel IX"><img src="assets/img/031-whatsapp-image-20261211-181646.jpg" alt="Fondo pixel art del último nivel" width="640" height="360" loading="lazy"></button>
+      <button class="gal-i" data-lb="assets/img/031-whatsapp-image-20261211-181646.jpg" data-cap="Atmósfera del Mictlán"><img src="assets/img/031-whatsapp-image-20261211-181646.jpg" alt="Atmósfera pixel art del Mictlán" width="640" height="360" loading="lazy"></button>
     </div></div></div>
   </div>
 
@@ -449,13 +461,13 @@
       </div></article>
       <article class="card" style="--i:1" data-tilt="14"><div class="card-in">
         <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <img class="px" src="assets/img/sprite-bestia-alebrije.png" alt="Bestia alebrije en pixel art" width="170" height="170" loading="lazy">
-        <h3>Bestia alebrije</h3><p>Colores de fiesta sobre colmillos de pesadilla.</p><i class="shine"></i>
+        <img class="px" src="assets/img/sprite-bestia-alebrije.png" alt="Xochitonal, bestia alebrije en pixel art" width="170" height="170" loading="lazy">
+        <h3>Xochitonal</h3><p>Colores de fiesta sobre colmillos de pesadilla.</p><i class="shine"></i>
       </div></article>
       <article class="card" style="--i:2" data-tilt="14"><div class="card-in">
         <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <img class="px" src="assets/img/sprite-bestia-osea.png" alt="Bestia ósea en pixel art" width="170" height="170" loading="lazy">
-        <h3>Bestia ósea</h3><p>Cuando la carne se acaba, el hambre se queda.</p><i class="shine"></i>
+        <img class="px" src="assets/img/sprite-bestia-osea.png" alt="Ahuizotl, bestia ósea en pixel art" width="170" height="170" loading="lazy">
+        <h3>Ahuizotl</h3><p>Cuando la carne se acaba, el hambre se queda.</p><i class="shine"></i>
       </div></article>
       <article class="card" style="--i:3" data-tilt="14"><div class="card-in">
         <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
@@ -464,8 +476,8 @@
       </div></article>
       <article class="card" style="--i:4" data-tilt="14"><div class="card-in">
         <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <img class="px" src="assets/img/sprite-alma-errante.png" alt="Alma errante en pixel art" width="170" height="170" loading="lazy">
-        <h3>Alma errante</h3><p>Busca a alguien que la recuerde.</p><i class="shine"></i>
+        <img class="px" src="assets/img/sprite-alma-errante.png" alt="Tzitzimime, alma errante en pixel art" width="170" height="170" loading="lazy">
+        <h3>Tzitzimime</h3><p>Busca a alguien que la recuerde.</p><i class="shine"></i>
       </div></article>
       <article class="card card-back" style="--i:5" data-tilt="14"><div class="card-in">
         <span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
@@ -486,32 +498,25 @@
     <p class="lead rv" style="--d:.1s">Arte del juego, hecho para usarse. Vendemos en México y cerramos tu pedido por WhatsApp.</p>
 
     <div class="prods">
-      <article class="prod rv draw" style="--d:0s" data-tilt3="8">
-        <div class="prod-disc"><svg viewBox="0 0 200 200" role="img" aria-label="Maqueta ilustrativa de una gorra con el medallón de calavera">
-          <path class="ln" pathLength="1" d="M40 122C40 62 70 40 100 40C130 40 160 62 160 122Z" fill="#14100c" stroke="#25150C" stroke-width="3"/>
-          <path class="ln" pathLength="1" d="M30 122H160C188 122 192 134 174 140C148 150 92 148 30 132Z" fill="#1d1812" stroke="#25150C" stroke-width="3"/>
-          <path class="ln" pathLength="1" d="M100 40V122M72 46C66 70 64 96 66 122M128 46C134 70 136 96 134 122" fill="none" stroke="#3a2e22" stroke-width="2"/>
-          <image href="assets/img/medallon-calavera-t.png" x="80" y="68" width="40" height="40" style="image-rendering:pixelated"/>
-        </svg></div>
+      <article class="prod rv" style="--d:0s" data-tilt3="8">
+        <div class="prod-disc"><img src="assets/img/merch-gorra.jpg" alt="Gorra negra con la calavera con flores y el nombre Mictlantecuhtli en pixel art" width="800" height="800" loading="lazy"></div>
         <h3>Gorra oficial</h3>
         <a class="btn btn-dark" href="#contacto" data-wa="Hola ELBACON studio, quiero mi gorra de Mictlantecuhtli. ¿Me pasan tallas, colores y precio?">Quiero mi gorra</a>
       </article>
-      <article class="prod rv draw" style="--d:.12s" data-tilt3="8">
-        <div class="prod-disc"><svg viewBox="0 0 200 200" role="img" aria-label="Maqueta ilustrativa de una camisa con la Piedra del Sol">
-          <path class="ln" pathLength="1" d="M72 36Q100 58 128 36L172 58L152 98L136 90V172H64V90L48 98L28 58Z" fill="#14100c" stroke="#25150C" stroke-width="3"/>
-          <path class="ln" pathLength="1" d="M72 36Q100 58 128 36" fill="none" stroke="#3a2e22" stroke-width="3"/>
-          <image href="assets/img/piedra-del-sol.png" x="74" y="84" width="52" height="52" style="image-rendering:pixelated"/>
-        </svg></div>
+      <article class="prod rv" style="--d:.1s" data-tilt3="8">
+        <div class="prod-disc"><img src="assets/img/merch-camisa-jaguar.jpg" alt="Camisa negra con un guerrero jaguar esquelético en pixel art y el nombre Mictlantecuhtli" width="800" height="800" loading="lazy"></div>
         <h3>Camisa oficial</h3>
-        <a class="btn btn-dark" href="#contacto" data-wa="Hola ELBACON studio, quiero mi camisa de Mictlantecuhtli. ¿Me pasan tallas, colores y precio?">Quiero mi camisa</a>
+        <p class="prod-sub">Guerrero jaguar</p>
+        <a class="btn btn-dark" href="#contacto" data-wa="Hola ELBACON studio, quiero la camisa Guerrero jaguar de Mictlantecuhtli. ¿Me pasan tallas, colores y precio?">Quiero mi camisa</a>
       </article>
-      <article class="prod rv draw" style="--d:.24s" data-tilt3="8">
-        <div class="prod-disc"><svg viewBox="0 0 200 200" role="img" aria-label="Maqueta ilustrativa de una sudadera con el medallón de calavera">
-          <path class="ln" pathLength="1" d="M70 34Q100 16 130 34L178 60L170 152H146V174H54V152H30L22 60Z" fill="#14100c" stroke="#25150C" stroke-width="3"/>
-          <path class="ln" pathLength="1" d="M76 38Q100 80 124 38" fill="none" stroke="#3a2e22" stroke-width="3"/>
-          <path class="ln" pathLength="1" d="M70 132H130L138 154H62Z" fill="none" stroke="#3a2e22" stroke-width="2.5"/>
-          <image href="assets/img/medallon-calavera-t.png" x="76" y="78" width="48" height="48" style="image-rendering:pixelated"/>
-        </svg></div>
+      <article class="prod rv" style="--d:.2s" data-tilt3="8">
+        <div class="prod-disc"><img src="assets/img/merch-camisa-calavera.jpg" alt="Camisa negra con una calavera con penacho de plumas y jade en pixel art y el nombre Mictlantecuhtli" width="800" height="800" loading="lazy"></div>
+        <h3>Camisa oficial</h3>
+        <p class="prod-sub">Calavera emplumada</p>
+        <a class="btn btn-dark" href="#contacto" data-wa="Hola ELBACON studio, quiero la camisa Calavera emplumada de Mictlantecuhtli. ¿Me pasan tallas, colores y precio?">Quiero mi camisa</a>
+      </article>
+      <article class="prod rv" style="--d:.3s" data-tilt3="8">
+        <div class="prod-disc"><img src="assets/img/merch-sudadera.jpg" alt="Sudadera negra con capucha y el logo de ELBACON studio mx, un tlacuache con la cola en llamas" width="800" height="800" loading="lazy"></div>
         <h3>Sudadera oficial</h3>
         <a class="btn btn-dark" href="#contacto" data-wa="Hola ELBACON studio, quiero mi sudadera de Mictlantecuhtli. ¿Me pasan tallas, colores y precio?">Quiero mi sudadera</a>
       </article>
@@ -556,7 +561,7 @@
 
 <!-- ============ 10 · LANZAMIENTO ============ -->
 <section id="lanzamiento" class="lanz dark" data-prog aria-labelledby="lanz-t">
-  <img class="lanz-bg" src="assets/img/029-whatsapp-image-20261211-181646.jpg" alt="" aria-hidden="true" width="1282" height="720" loading="lazy">
+  <img class="lanz-bg" src="assets/img/031-whatsapp-image-20261211-181646.jpg" alt="" aria-hidden="true" width="1282" height="720" loading="lazy">
   <div class="lanz-shade" aria-hidden="true"></div>
   <div class="marzo" aria-hidden="true"><span>MARZO</span></div>
   <div class="wrap lanz-in">

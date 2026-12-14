@@ -101,6 +101,7 @@ body.onl .halo{opacity:0}
 .brand-name{font:400 .95rem/1 var(--f-d);letter-spacing:.08em;white-space:nowrap}
 .nav-d{display:none}
 .hdr-cta{display:none}
+.hdr-soc{display:none}
 .hdr.on-light{background:rgba(235,223,194,.86);color:var(--ink);border-color:rgba(37,21,12,.18)}
 .burger{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-content:center;gap:5px;color:inherit}
 .burger span{display:block;width:24px;height:2px;background:currentColor;transition:transform .3s,opacity .3s}
@@ -196,6 +197,10 @@ body.onl .halo{opacity:0}
 @keyframes wmSweep{0%,62%{background-position:100% 0,0 0}100%{background-position:0% 0,0 0}}
 @media (min-width:900px) and (hover:hover){.wm-fx.cr{filter:url(#cracks)}}
 .hero-sub{font-style:italic;font-size:clamp(1.05rem,2.6vw,1.5rem);line-height:1.5;max-width:44ch;color:var(--tx);text-shadow:0 2px 14px rgba(0,0,0,.8)}
+.soc-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem .8rem;font:700 .74rem/1 var(--f-h);letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.soc-row a{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .95rem;border:1px solid rgba(237,239,244,.3);background:rgba(4,9,8,.5);color:var(--tx);transition:color .2s,border-color .2s}
+.soc-row a:hover{color:var(--or);border-color:var(--or)}
+@media (max-width:480px){.soc-row span{display:none}}
 .fx .hi{opacity:0;transform:translateY(20px)}
 .fx.loaded .hi{opacity:1;transform:none;transition:opacity .9s ease var(--d,0s),transform .9s cubic-bezier(.2,.8,.2,1) var(--d,0s)}
 .fx.loaded .wm-3d.hi{transition:none}
@@ -428,7 +433,11 @@ html:not(.fx) .pacto-greca{display:none}
   background:radial-gradient(circle at 35% 28%,#FFC46B,var(--or) 55%,var(--or-d));box-shadow:0 18px 36px rgba(168,69,42,.35),inset 0 -10px 24px rgba(0,0,0,.18);
   transform:perspective(700px) rotateY(calc(var(--tx,0)*1deg)) rotateX(calc(var(--ty,0)*-1deg));transition:transform .2s ease-out}
 .prod-disc svg{width:80%;height:80%;overflow:visible}
+.prod-disc{max-width:100%}
+.prod-disc img{width:calc(100% - 14px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(37,21,12,.28)}
 .prod h3{font-size:1.7rem}
+.prod .btn{margin-top:auto}
+.prod-sub{margin-top:-.75rem;font:700 .78rem/1 var(--f-h);letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
 .tienda .small{text-align:center;margin-top:1.6rem}
 .steps{list-style:none;display:grid;gap:1rem;margin-top:3rem}
 .steps li{display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border:2px solid var(--ink);background:rgba(255,255,255,.35);font-size:1.1rem}
@@ -537,9 +546,12 @@ html:not(.fx) .pacto-greca{display:none}
    ESCRITORIO (≥ 900 px)
    ========================================================================== */
 @media (min-width:700px){
-  .prods{grid-template-columns:repeat(3,1fr)}
+  .prods{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps{grid-template-columns:repeat(3,1fr)}
   .steps li{flex-direction:column;text-align:center}
+}
+@media (min-width:1100px){
+  .prods{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 @media (min-width:900px){
   .hdr{padding:0 2rem}
@@ -548,6 +560,9 @@ html:not(.fx) .pacto-greca{display:none}
   .nav-d a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;background:var(--or);transform:scaleX(0);transform-origin:left;transition:transform .3s}
   .nav-d a:hover::after{transform:scaleX(1)}
   .hdr-cta{display:inline-flex}
+  .hdr-soc{display:flex;gap:.1rem;margin-right:.3rem}
+  .hdr-soc a{display:grid;place-items:center;width:38px;height:38px;opacity:.85;transition:color .2s,opacity .2s}
+  .hdr-soc a:hover{color:var(--or);opacity:1}
   .burger,.menu{display:none}
   .brand{margin-right:0}
   .hud{padding:0 2rem}
